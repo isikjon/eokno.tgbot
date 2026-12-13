@@ -18,7 +18,7 @@ from telegram.ext import (
 import re
 
 # Конфигурация API и базы данных
-API_TOKEN = "7810266531:AAHbcd_YNWiCIRZwCVxqc0D2AdphHhkJkBY"
+API_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 DB_CONFIG = {
     'host': 'localhost',
     'user': 'websen9w_parser',
